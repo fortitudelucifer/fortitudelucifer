@@ -77,6 +77,14 @@ My path into AI began with an undergraduate thesis applying **machine learning t
 </tr>
 </table>
 
+## 3D Graphics & Robotics
+
+In 2021, I worked through Cinema 4D and Houdini tutorials, building and animating each scene by hand. In 2026, I took on a different motion problem with the Booster K1. How do you keep track of a chair as the robot carrying the camera walks and turns?
+
+[![Clips from my 2021 animation studies alongside a diagram of the Booster K1 tracking a chair](https://fortitudelucifer.github.io/3d-portfolio/preview.gif)](https://fortitudelucifer.github.io/3d-portfolio/)
+
+[Watch the 10 animation studies](https://fortitudelucifer.github.io/3d-portfolio/#work) · [Explore the K1 tracking diagrams](https://fortitudelucifer.github.io/3d-portfolio/#robotics) · [Try the bilingual speech demo](https://fortitudelucifer.github.io/3d-portfolio/#speech)
+
 ## 🧩 More Work
 
 - **[KG-PRMAL](https://github.com/fortitudelucifer/KG-PRMAL)** — Paper-to-code reproduction for adaptive learning recommendation using knowledge graphs, learner profiles, and offline RL.
